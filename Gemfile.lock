@@ -89,7 +89,7 @@ GEM
       bundler (>= 1.2.0)
       thor (~> 1.0)
     concurrent-ruby (1.3.8)
-    connection_pool (3.0.2)
+    connection_pool (3.0.3)
     crass (1.0.7)
     cronex (0.15.0)
       tzinfo
@@ -305,8 +305,8 @@ GEM
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
       tsort
-    redis (5.4.1)
-      redis-client (>= 0.22.0)
+    redis (6.1.1)
+      redis-client (= 0.31.0)
     redis-client (0.31.0)
       connection_pool
     regexp_parser (2.13.1)
@@ -441,7 +441,7 @@ DEPENDENCIES
   puma (>= 5.0)
   rack-cors
   rails (~> 8.1.4)
-  redis (~> 5.0)
+  redis (~> 6.1)
   rubocop-rails-omakase
   ruby-openai
   sidekiq
